@@ -468,3 +468,5 @@ h1, h2, h3 {
 }
 .recht .zurueck:hover { color: var(--text); text-decoration: none; }
 .stand { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--rand); }
+
+.karte-link { margin-top: 1.1rem; }
