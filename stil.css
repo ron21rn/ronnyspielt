@@ -305,6 +305,7 @@ h1, h2, h3 {
   background: linear-gradient(150deg, rgba(44, 156, 255, .12), rgba(14, 28, 51, .6));
   border-style: dashed;
 }
+.karte-ganz { grid-column: 1 / -1; }
 .karte-text-nur .karte-text { padding: 30px 30px 32px; }
 .klein { font-size: 14px; color: var(--leise); }
 
@@ -315,8 +316,8 @@ h1, h2, h3 {
   text-transform: uppercase;
   backdrop-filter: blur(6px);
 }
-.marke-schild.fertig { background: rgba(61, 220, 151, .18); color: var(--gruen); border: 1px solid rgba(61, 220, 151, .4); }
-.marke-schild.arbeit { background: rgba(255, 181, 71, .16); color: var(--orange); border: 1px solid rgba(255, 181, 71, .4); }
+.marke-schild.fertig { background: rgba(6, 34, 30, .82); color: var(--gruen); border: 1px solid rgba(61, 220, 151, .4); }
+.marke-schild.arbeit { background: rgba(36, 26, 12, .82); color: var(--orange); border: 1px solid rgba(255, 181, 71, .4); }
 
 /* ---------------------------------------------- Plugin-Kacheln */
 
