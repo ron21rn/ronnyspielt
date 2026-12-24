@@ -474,3 +474,45 @@ h1, h2, h3 {
 .demo-info { margin-top: .6rem; }
 .demo-hinweis { margin-top: 1.8rem; max-width: 62ch; }
 .plugin figcaption .plugin-demo { margin: .7rem 0 0; align-self: flex-start; }
+
+/* ---- Bildergalerie der Spiele ---- */
+.karte-bild[data-gross] { cursor: zoom-in; }
+.galerie {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px;
+  padding: 4px 0 0; background: #081122;
+}
+.galerie a { display: block; overflow: hidden; cursor: zoom-in; }
+.galerie img {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover;
+  opacity: .82; transition: opacity .2s, transform .35s;
+}
+.galerie a:hover img, .galerie a:focus-visible img { opacity: 1; transform: scale(1.06); }
+.galerie a:focus-visible { outline: 2px solid var(--akzent); outline-offset: -2px; }
+
+.betrachter {
+  width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none;
+  margin: 0; padding: 0; border: 0; background: rgba(3, 8, 18, .95); color: var(--text);
+}
+.betrachter[open] { display: grid; grid-template-rows: minmax(0, 1fr) auto; }
+.betrachter::backdrop { background: transparent; }
+.betrachter figure { margin: 0; padding: 60px 76px 8px; min-height: 0; display: flex; align-items: center; justify-content: center; }
+.betrachter figure img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 6px; }
+.betrachter p { margin: 0; padding: 8px 20px 22px; text-align: center; }
+.betrachter p strong { color: var(--akzent); }
+.betrachter p span { display: block; font-size: 14px; opacity: .7; }
+.betrachter button {
+  position: absolute; width: 48px; height: 48px; border-radius: 50%;
+  border: 1px solid var(--rand); background: rgba(14, 28, 51, .9); color: var(--text);
+  font-size: 24px; line-height: 1; cursor: pointer; padding: 0;
+}
+.betrachter button:hover, .betrachter button:focus-visible { background: var(--akzent); color: #04101f; }
+.betrachter .zu { top: 10px; right: 14px; }
+.betrachter .zurueck { left: 14px; top: calc(50% - 24px); }
+.betrachter .weiter { right: 14px; top: calc(50% - 24px); }
+@media (max-width: 700px) {
+  .betrachter figure { padding: 64px 8px 8px; }
+  .betrachter p { padding-bottom: 84px; }
+  .betrachter .zurueck, .betrachter .weiter { top: auto; bottom: 20px; }
+  .betrachter .zurueck { left: calc(50% - 60px); }
+  .betrachter .weiter { right: calc(50% - 60px); }
+}
