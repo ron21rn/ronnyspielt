@@ -516,3 +516,32 @@ h1, h2, h3 {
   .betrachter .zurueck { left: calc(50% - 60px); }
   .betrachter .weiter { right: calc(50% - 60px); }
 }
+
+/* ---- Unterseite Fahreralltag ---- */
+.mod { padding: 116px 24px 90px; }
+.mod-zurueck { display: inline-block; margin-bottom: 26px; color: var(--leise); font-weight: 600; }
+.mod-zurueck:hover { color: var(--text); text-decoration: none; }
+.mod-kopf { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 36px; align-items: center; }
+.mod-kopf h1 { font-size: clamp(44px, 7vw, 80px); margin-bottom: 18px; }
+.mod-kopf .karte:hover { transform: none; }
+.sprung { display: flex; flex-wrap: wrap; gap: 10px; margin: 48px 0 26px; }
+.sprung a {
+  padding: 7px 15px; border: 1px solid var(--rand-hell); border-radius: 999px;
+  color: var(--text); font-size: 15px; font-weight: 600;
+}
+.sprung a:hover { background: rgba(44, 156, 255, .12); border-color: var(--akzent); text-decoration: none; }
+.themen { columns: 340px 3; column-gap: 22px; }
+.thema {
+  break-inside: avoid; margin: 0 0 22px; padding: 22px 24px 14px;
+  background: var(--karte); border: 1px solid var(--rand); border-radius: var(--rund);
+}
+.thema:target { border-color: var(--akzent); }
+.thema h2 { font-size: 27px; margin-bottom: 14px; }
+.thema ul { list-style: none; margin: 0; padding: 0; }
+.thema li { position: relative; padding-left: 20px; margin-bottom: 11px; color: #cbd9ee; line-height: 1.5; }
+.thema li::before {
+  content: ""; position: absolute; left: 0; top: .55em; width: 7px; height: 7px;
+  border-radius: 50%; background: var(--akzent);
+}
+.thema-grenzen { border-style: dashed; border-color: rgba(255, 181, 71, .45); }
+.thema-grenzen li::before { background: var(--orange); }
