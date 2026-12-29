@@ -57,7 +57,7 @@
         <p class="karte-link">
             <a class="knopf" href="https://github.com/ron21rn/ronnyspielt/releases/download/demos-1/Fahreralltag_Setup.exe">Demo laden</a>
           </p>
-          <p class="klein demo-info">22 MB · Fassung 1.18.37 · 10 Stunden Spielzeit, mit jeder neuen Fassung wieder von vorn · braucht ETS2 oder ATS</p>
+          <p class="klein demo-info">47 MB · Fassung 1.18.40 · 10 Stunden Spielzeit, mit jeder neuen Fassung wieder von vorn · braucht ETS2 oder ATS</p>
         <p class="klein">
       Die Demo ist kostenlos und kommt von GitHub. Sie ist nicht signiert, deshalb fragt Windows beim ersten Start
       nach: „Weitere Informationen“, dann „Trotzdem ausführen“.
@@ -93,6 +93,10 @@
           <a href="bilder/fahreralltag_mechaniker.jpg" data-text="Der Mechaniker in Winterkleidung"><img src="bilder/fahreralltag_mechaniker_k.jpg" alt="Fahreralltag: Der Mechaniker in Winterkleidung" loading="lazy" width="320" height="180"></a>
           <a href="bilder/fahreralltag_hirsch.jpg" data-text="Der Hirsch aus der Nähe"><img src="bilder/fahreralltag_hirsch_k.jpg" alt="Fahreralltag: Der Hirsch aus der Nähe" loading="lazy" width="320" height="180"></a>
           <a href="bilder/fahreralltag_kiverkehr.jpg" data-text="Den Verkehr selbst einstellen"><img src="bilder/fahreralltag_kiverkehr_k.jpg" alt="Fahreralltag: Den Verkehr selbst einstellen" loading="lazy" width="320" height="180"></a>
+          <a href="bilder/fahreralltag_auflieger_offen.jpg" data-text="3D-Modell: der eigene Planenauflieger, offen und beladen"><img src="bilder/fahreralltag_auflieger_offen_k.jpg" alt="Fahreralltag: 3D-Modell: der eigene Planenauflieger, offen und beladen" loading="lazy" width="320" height="180"></a>
+          <a href="bilder/fahreralltag_auflieger_zu.jpg" data-text="3D-Modell: der Planenauflieger im Design Nordlicht"><img src="bilder/fahreralltag_auflieger_zu_k.jpg" alt="Fahreralltag: 3D-Modell: der Planenauflieger im Design Nordlicht" loading="lazy" width="320" height="180"></a>
+          <a href="bilder/fahreralltag_auflieger_heck.jpg" data-text="3D-Modell: Blick durch die offenen Hecktüren"><img src="bilder/fahreralltag_auflieger_heck_k.jpg" alt="Fahreralltag: 3D-Modell: Blick durch die offenen Hecktüren" loading="lazy" width="320" height="180"></a>
+          <a href="bilder/fahreralltag_motorwagen.jpg" data-text="3D-Modell: Motorwagen mit Wechselbrücke im Design Retro"><img src="bilder/fahreralltag_motorwagen_k.jpg" alt="Fahreralltag: 3D-Modell: Motorwagen mit Wechselbrücke im Design Retro" loading="lazy" width="320" height="180"></a>
         </div><!-- /galerie -->
       </div>
     </div>
@@ -104,6 +108,7 @@
       <a href="#zu-fuss">Aussteigen und zu Fuss</a>
       <a href="#stationen">Stationen</a>
       <a href="#auftraege">Aufträge und Laden</a>
+      <a href="#auflieger">Auflieger und Motorwagen</a>
       <a href="#firma">Firma und Geld</a>
       <a href="#polizei">Polizei und Pannen</a>
       <a href="#wetter">Wetter und Umgebung</a>
@@ -156,6 +161,7 @@
         <h2>Aussteigen und zu Fuss</h2>
         <ul>
           <li>Aussteigen mit Türanimation, leerer Fahrersitz, Abfahrtskontrolle um den Lkw</li>
+          <li>Türen aller Lkw des Spiels von Hand öffnen: Fahrer- und Beifahrertür, Frontklappe und Staufächer aussen, soweit das Modell sie hat (nur ETS2)</li>
           <li>Zu Fuss gehen, rennen, ducken (Strg), springen (Leertaste)</li>
           <li>Eigener Körper: Hände, Brust und Schuhe beim Blick nach unten, und im Spiegel steht man auch</li>
           <li>Der Verkehr hält an, wenn man zu Fuss auf der Strasse steht</li>
@@ -182,6 +188,18 @@
           <li>Teilladung: Beiladung und zweite Abladestelle</li>
           <li>Nach jeder Tour eine Abrechnung per Mail: Verdienst, Diesel, Maut, Fähre, Strafen und was übrig bleibt</li>
           <li>Telefon als Notlösung: Kommt man mit dem Lkw nicht zur Anmeldung, meldet ein Anruf die Ablieferung</li>
+        </ul>
+      </section>
+      <section class="thema" id="auflieger">
+        <h2>Auflieger und Motorwagen</h2>
+        <ul>
+          <li>Auflieger des Spiels öffnen: Hecktüren an Koffer- und Kühlaufliegern, Planen links und rechts an Planenaufliegern; einzelne Modelle bleiben zu</li>
+          <li>Eigener Planenauflieger beim Trailerhändler, mit Planen und Hecktüren zum Öffnen, in vier Designs: Nordlicht, Asphalt, Retro und Alpen</li>
+          <li>Wechselzug: Motorwagen mit Wechselbrücke und Anhänger, beide Aufbauten gehen auf; die Brücke bleibt auf ihren Stützbeinen stehen</li>
+          <li>Dazu ein Motorwagen mit festem Aufbau und passendem Anhänger</li>
+          <li>Verladen zum Zusehen: Am Tiefbett setzt ein Kran schwere Teile auf, Bagger und Radlader fahren über Rampen auf</li>
+          <li>Auf den Autotransporter fahren die Fahrzeuge nacheinander auf</li>
+          <li>Wer mit offener Plane losfährt, wird gewarnt; ab 15 km/h geht alles von selbst zu</li>
         </ul>
       </section>
       <section class="thema" id="firma">
@@ -229,15 +247,20 @@
           <li>Läuft unter DX11 und DX12, auf mehreren Bildschirmen, in ETS2 und ATS</li>
           <li>Tasten frei belegbar, Einstellungen auf Unterseiten</li>
           <li>Läuft auch ganz ohne DLCs; das Setup wählt die passende Auto-Mod, und das Plugin meldet sich im Spiel, wenn sie nicht zum Reisebus-DLC passt oder zu alt ist</li>
-          <li>Setup mit Deinstaller; für ETS2 bringt es drei Mod-Dateien für Version 1.62 mit (Pkw, Winter, Autos), die man im Mod-Manager selbst einschaltet</li>
+          <li>Setup mit Deinstaller; für ETS2 bringt es vier Mod-Dateien für Version 1.62 mit (Pkw, Winter, Autos, Trailer)</li>
+          <li>Die fünfte Mod, „Türen“, erzeugt das Setup zum Schluss auf dem eigenen PC aus dem installierten Spiel: geschätzt ein bis fünf Minuten, rund 330 MB. Nach einem Spiel-Update erneuert das Plugin sie selbst. Sie enthält Modelle des Spiels, bitte nicht weitergeben</li>
+          <li>Alle Mods schaltet man im Mod-Manager selbst ein, von oben nach unten: Pkw, Winter (nur für Dauerschnee), Autos, Trailer, Türen</li>
         </ul>
       </section>
       <section class="thema thema-grenzen" id="grenzen">
         <h2>Was nicht geht</h2>
         <ul>
-          <li>Autos und Winterwelt gibt es nur in ETS2, nicht in ATS</li>
+          <li>Autos, Winterwelt, Türen und die neuen Auflieger gibt es nur in ETS2, nicht in ATS</li>
           <li>Das Umsteigen ins Auto ist noch neu: vorher den Spielstand sichern</li>
           <li>Die Neuerungen seit 1.18.28 an Autos, Polizei, Pannendienst, Verkehr und Tieren sind im Testprogramm geprüft, aber noch nicht alle im Spiel bestätigt</li>
+          <li>Türen, Auflieger zum Öffnen, Motorwagen und das sichtbare Verladen sind ganz neu und im Spiel noch nicht erprobt</li>
+          <li>Planen und Türen am Auflieger gehen nur auf, solange er am Lkw hängt</li>
+          <li>Vor dem Deinstallieren oder Abschalten der Mods in einen Lkw des Spiels umsteigen und die eigenen Auflieger der Trailer-Mod verkaufen</li>
           <li>Ohne das Plugin, also auch nach dem Ende der Demo, haben die Autos keinen Motorklang</li>
           <li>Die Beine des eigenen Körpers bewegen sich beim Gehen noch nicht</li>
           <li>Schnee, Schmutz, Tiere, Leute und Wolken kommen vom Plugin; das Spiel selbst kennt sie nicht</li>
